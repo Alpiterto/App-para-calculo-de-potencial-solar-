@@ -63,9 +63,10 @@ Una herramienta de ingeniería profesional diseñada para estimar el potencial d
 
 ## 🖼️ Preview
 
-*(Add a screenshot of the app showing results here)*
+*(<img width="1015" height="716" alt="image" src="https://github.com/user-attachments/assets/2cce18ee-e3e1-4103-abd5-db9270a22249" />
+)*
 
 ---
 
-**Author:** [Tu Nombre]
+**Author:** [Angel Torres]
 **Data Source:** NASA Prediction of Worldwide Energy Resources (POWER) Project.
